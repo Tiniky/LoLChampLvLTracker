@@ -120,7 +120,7 @@ h1:hover, h2:hover {
 
 .menu {
     position: fixed;
-    top: -200px;
+    top: -260px;
     right: 20px;
     width: 180px;
     background: #222;
@@ -147,4 +147,108 @@ h1:hover, h2:hover {
 
 .menu-item.active {
     background: #444;
+}
+
+.aa-instructions {
+    max-width: 700px;
+    color: #ccc;
+}
+
+.aa-status {
+    min-height: 1.2em;
+    color: #ffd700;
+    font-size: 14px;
+}
+
+.aa-upload-area {
+    border: 2px dashed #555;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    background: #1a1a1a;
+    max-width: 700px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.aa-upload-area.aa-dragover {
+    border-color: #ffd700;
+    background: #222;
+}
+
+.aa-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 10px 0;
+}
+
+.aa-canvas-wrapper {
+    max-width: 100%;
+    margin: 10px 0;
+}
+
+#aaCanvas {
+    max-width: 100%;
+    height: auto;
+    width: auto;
+    border-radius: 8px;
+    cursor: crosshair;
+    display: block;
+}
+
+.aa-results {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 900px;
+}
+
+.aa-empty {
+    color: #aaa;
+}
+
+.aa-result-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #222;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.aa-marker-index {
+    width: 30px;
+    font-weight: bold;
+    text-align: center;
+    color: #ffd700;
+}
+
+.aa-thumb, .aa-match-icon {
+    cursor: default;
+}
+
+.aa-badge {
+    min-width: 36px;
+    text-align: center;
+    font-weight: bold;
+    background: #333;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.aa-champ-select {
+    flex: 1;
+    background: #111;
+    color: white;
+    border: 1px solid #555;
+    padding: 5px;
+}
+
+.aa-remove {
+    background: #333;
+    border: 1px solid #555;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
 }

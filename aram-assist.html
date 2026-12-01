@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>LoL - Aram Assist</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="hamburger-menu" onclick="toggleMenu()">
+        <div class="hamburger-icon">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <div id="menu" class="menu">
+        <a href="index.html" class="menu-item">Level Overview</a>
+        <a href="aram.html" class="menu-item">Focus</a>
+        <a href="challenge.html" class="menu-item">Challenges</a>
+        <a href="aram-assist.html" class="menu-item active">Aram Assist</a>
+    </div>
+
+    <h1>Aram Assist</h1>
+    <p class="aa-instructions">
+        Screenshot your ARAM lobby / loading screen, upload it below (or paste it with Ctrl+V), then click the
+        center of each champion icon you want identified. Matches are listed with your least played
+        (lowest level / least XP) champions first, so you know who to prioritize. Recognition is a best-effort
+        visual match &mdash; double-check the suggested champion and use the dropdown to correct it if needed.
+    </p>
+
+    <div id="aaStatus" class="aa-status"></div>
+
+    <div id="aaUploadArea" class="aa-upload-area">
+        <input type="file" id="aaFileInput" accept="image/*" />
+        <p>Drop an image here, or paste a screenshot anywhere on this page (Ctrl+V)</p>
+    </div>
+
+    <div id="aaControls" class="aa-controls" style="display: none;">
+        <label>Sample size:
+            <input type="range" id="aaSampleSize" min="20" max="250" value="80" />
+            <span id="aaSampleSizeValue">80</span>px
+        </label>
+        <button onclick="aaUndoMarker()">Undo Last Pick</button>
+        <button onclick="aaClearMarkers()">Clear Picks</button>
+        <button onclick="aaReset()">New Screenshot</button>
+    </div>
+
+    <div id="aaCanvasWrapper" class="aa-canvas-wrapper" style="display: none;">
+        <canvas id="aaCanvas"></canvas>
+    </div>
+
+    <h2>Identified Champions</h2>
+    <div id="aaResults" class="aa-results"></div>
+
+    <script src="core.js"></script>
+    <script src="aram-assist.js"></script>
+</body>
+
+</html>
